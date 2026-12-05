@@ -1,4 +1,4 @@
-# Christmas in the Park 2026
+# Christmas In The Park 2026
 ## O Come, All Ye Faithful
 
 O come, all ye faithful, joyful and triumphant,  
