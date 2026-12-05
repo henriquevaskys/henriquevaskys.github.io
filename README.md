@@ -166,7 +166,7 @@ We wish you a Merry Christmas
 We wish you a Merry Christmas  
 We wish you a Merry Christmas and a Happy New Year!
 
-## The 12 Days of Christmas Lyrics
+## The 12 Days of Christmas
 On the first day of Christmas  
 my true love sent to me:  
 A Partridge in a Pear Tree  
