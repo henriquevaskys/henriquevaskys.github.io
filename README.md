@@ -29,6 +29,8 @@ O come let us adore Him,
 O come let us adore Him,  
 Christ the Lord!  
 
+### 🎄🎄🎄🎄🎄🎄🎄🎄
+
 ## Away in a Manger
 Away in a manger, no crib for His bed  
 The little Lord Jesus laid down His sweet head  
@@ -44,6 +46,8 @@ Be near me, Lord Jesus; I ask Thee to stay
 Close by me forever, and love me I pray  
 Bless all the dear children in Thy tender care  
 And take us to Heaven to live with Thee there.
+
+### 🎄🎄🎄🎄🎄🎄🎄🎄
 
 ## Ding Dong Merrily on High
 Ding-dong! Merrily on high  
@@ -64,6 +68,8 @@ May you beautifully rhyme
 Your evetime song, you singers:  
 Gloria, hosanna in excelsis  
 Gloria, hosanna in excelsis
+
+### 🎄🎄🎄🎄🎄🎄🎄🎄
 
 ## God Rest Ye Merry Gentlemen
 God rest ye merry gentlemen  
@@ -99,6 +105,8 @@ Oh tidings of comfort and joy
 Comfort and joy  
 Oh tidings of comfort and joy
 
+### 🎄🎄🎄🎄🎄🎄🎄🎄
+
 ## Hark the Herald Angels
 Hark! The herald angels sing:  
 Glory to the new-born King;
@@ -131,6 +139,8 @@ Born that man no more may die,
 Born to raise the sons of earth,  
 Born to give them second birth.
 
+### 🎄🎄🎄🎄🎄🎄🎄🎄
+
 ## Silent Night
 Silent Night! Holy Night!  
 All is calm, all is bright  
@@ -153,6 +163,8 @@ With the dawn of redeeming grace,
 Jesus, Lord, at thy birth,  
 Jesus Lord at thy birth.
 
+### 🎄🎄🎄🎄🎄🎄🎄🎄
+
 ## We Wish You a Merry Christmas
 We wish you a Merry Christmas  
 We wish you a Merry Christmas  
@@ -165,6 +177,8 @@ We wish you a Merry Christmas and a Happy New Year
 We wish you a Merry Christmas  
 We wish you a Merry Christmas  
 We wish you a Merry Christmas and a Happy New Year!
+
+### 🎄🎄🎄🎄🎄🎄🎄🎄
 
 ## The 12 Days of Christmas
 On the first day of Christmas  
