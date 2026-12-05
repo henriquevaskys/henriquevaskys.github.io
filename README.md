@@ -1,78 +1,172 @@
 # Christmas in the Park 2026
+## O Come, All Ye Faithful
 
-## O Come all ye Faithful
+O come, all ye faithful, joyful and triumphant,  
+O come ye, O come ye to Bethlehem;  
+Come and behold Him  
+Born the King of Angels:
 
-O come, all ye faithful,
-
-Joyful and triumphant,
-
-O come ye, O come ye to
-
-Bethlehem
-
-Come and behold him
-
-Born the King of angels:
-
-
-
-O come let us adore him, O come
-
-let us adore him, O come let us
-
-adore him
-
+O come let us adore Him,  
+O come let us adore Him,  
+O come let us adore Him,  
 Christ the Lord!
 
+Sing, choirs of angels, sing in exultation,  
+Sing, all ye citizens of Heaven above!  
+Glory to God in the highest:
 
+O come let us adore Him,  
+O come let us adore Him,  
+O come let us adore Him,  
+Christ the Lord!
 
-Sing, choirs of angels,
+Yea, Lord, we greet thee, born this happy morning;  
+Jesus, to thee be glory given!  
+Word of the Father, now in flesh appearing!
 
-Sing in exultation,
+O come let us adore Him,  
+O come let us adore Him,  
+O come let us adore Him,  
+Christ the Lord!  
 
-Sing, all ye citizens of Heaven
+## Away in a Manger
+Away in a manger, no crib for His bed  
+The little Lord Jesus laid down His sweet head  
+The stars in the bright sky looked down where He lay  
+The little Lord Jesus asleep on the hay.
 
-above;
+The cattle are lowing, the poor Baby awakes  
+But little Lord Jesus, no crying He makes  
+I love Thee, Lord Jesus! Look down from the sky  
+And stay by my side till morning is nigh.
 
-Glory to God
+Be near me, Lord Jesus; I ask Thee to stay  
+Close by me forever, and love me I pray  
+Bless all the dear children in Thy tender care  
+And take us to Heaven to live with Thee there.
 
-In the highest:
+## Ding Dong Merrily on High
+Ding-dong! Merrily on high  
+In heaven the bells are ringing.  
+Ding-dong! Verily the sky  
+Is riven with angels singing:
 
+Gloria, hosanna in excelsis!  
+E'en so, here below, below,  
+Let steeple bells be swungen;  
+And i-o, i-o, i-o,  
+By priest and people sungen!  
 
+Gloria, hosanna in excelsis!  
+Pray you, dutifully prime  
+Your matin chime, you ringers;  
+May you beautifully rhyme  
+Your evetime song, you singers:  
+Gloria, hosanna in excelsis  
+Gloria, hosanna in excelsis
 
-O come let us adore him, O come
+## God Rest Ye Merry Gentlemen
+God rest ye merry gentlemen  
+Let nothing you dismay  
+For Jesus Christ our Saviour  
+Was born upon this day,  
+To save us all from Satan’s pow’r  
+When we were gone astray
 
-let us adore him, O come let us
+Oh tidings of comfort and joy  
+Comfort and joy  
+Oh tidings of comfort and joy.
 
-adore him
+From God our heavenly Father  
+A blessed angel came,  
+And unto certain shepherds  
+Brought tidings of the same,  
+How that in Bethlehem was born  
+The Son of God by name.
 
-Christ the Lord.
+Oh tidings of comfort and joy  
+Comfort and joy  
+Oh tidings of comfort and joy.
 
+The Shepherds at those tidings  
+Rejoic-ed much in mind,  
+And left their flocks a-feeding  
+In tempest, storm and wind,  
+And went to Bethlehem straight’way  
+This blessed Babe to find.
 
+Oh tidings of comfort and joy  
+Comfort and joy  
+Oh tidings of comfort and joy
 
-Yea, Lord, we greet thee,
+## Hark the Herald Angels
+Hark! The herald angels sing:  
+Glory to the new-born King;
+Peace on earth, and mercy mild,  
+God and sinners reconciled.  
+Joyful, all ye nation rise,  
+Join the triumph of the skies;  
+With the angelic host proclaim,  
+Christ is born in Bethlehem.  
 
-Born this happy morning;
+Hark! The herald angels sing:  
+Glory to the new-born King.
 
-Jesus, to thee be glory given;
+Christ, by highest heaven adored,  
+Christ, the everlasting Lord,  
+late in time behold him come,  
+offspring of the Virgin’s womb:  
+veiled in flesh the Godhead see;  
+hail th’incarnate Deity,  
+pleased with us in flesh to dwell,  
+Jesus, our Immanuel.  
 
-Word of the Father,
+Hail the Heaven-born  
+Prince of Peace!  
+Hail the Sun of righteousness!  
+Light and life to all He brings,  
+Risen with healing in His wings.  
+Mild he lays His glory by,  
+Born that man no more may die,  
+Born to raise the sons of earth,  
+Born to give them second birth.
 
-Now in flesh appearing:
+## Silent Night
+Silent Night! Holy Night!  
+All is calm, all is bright  
+Round yon virgin mother and Child  
+Holy Infant so tender and mild,  
+Sleep in heavenly peace,  
+Sleep in heavenly peace.
 
+Silent night! Holy night!  
+Shepherds quake at the sight;  
+Glories stream from heaven afar,  
+Heavenly hosts sing Alleluia!  
+Christ the Saviour is born,  
+Christ the Saviour is born!
 
+Silent night! Holy night!  
+Son of God, love's pure light;  
+Radiant beams from thy holy face  
+With the dawn of redeeming grace,  
+Jesus, Lord, at thy birth,  
+Jesus Lord at thy birth.
 
-O come let us adore him, O come
+## We Wish You a Merry Christmas
+We wish you a Merry Christmas  
+We wish you a Merry Christmas  
+We wish you a Merry Christmas and a Happy New Year!
 
-let us adore him, O come let us
+Good tidings we bring  
+To you and your kin,  
+We wish you a Merry Christmas and a Happy New Year
 
-adore him
+We wish you a Merry Christmas  
+We wish you a Merry Christmas  
+We wish you a Merry Christmas and a Happy New Year!
 
-Christ the Lord.
-
-
-# The 12 Days of Christmas Lyrics
-
+## The 12 Days of Christmas Lyrics
 On the first day of Christmas  
 my true love sent to me:  
 A Partridge in a Pear Tree  
